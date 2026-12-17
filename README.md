@@ -9,10 +9,10 @@ Este repositório só hospeda o instalador do **CofreFin** para Windows 10/11 (6
 
 ## Verificar o arquivo
 
-SHA-256 de `CofreFin-Instalador.exe` (v1.1.0):
+SHA-256 de `CofreFin-Instalador.exe` (v1.1.1):
 
 ```
-baa52f6c0b3749ee5070e4472638962a0012054753416b451fdcff5786f8325c
+030b37dfb019d7b24b5c587e034625376d893cd19ac48a7dd19a2fbbbfba7c7e
 ```
 
 No PowerShell: `Get-FileHash .\CofreFin-Instalador.exe -Algorithm SHA256`
